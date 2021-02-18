@@ -1,0 +1,3 @@
+Welcome to the patterning wiki!
+
+This is something to try out... 
